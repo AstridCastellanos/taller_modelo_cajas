@@ -1,12 +1,17 @@
 :root {
     font-family: 'montserrat', sans-serif;
-    line-height: 1.8vh;
+    line-height: 2vh;
+    --background-color: rgb(252, 243, 245);
+}
+
+html {
+    background-color: var(--background-color);
 }
 
 header {
     text-align: center;
     text-align-last: center;
-    line-height: 6.0vh;
+    margin-top: 8vh;
 }
 
 h1 {
@@ -28,3 +33,58 @@ p {
     text-align-last: center;
 }
 
+#presentacion {
+    margin-top: 60px;
+}
+
+#overflow-css > h2, h3 {
+    margin-top: 60px;
+}
+
+#banner-img {
+    overflow: auto;
+    width: 100%;
+}
+
+#banner-img > img {
+    height: 200px;
+    overflow: auto;
+    display: block;
+    margin: auto;
+}
+
+#informacion-grupos {
+    text-align: center;
+}
+
+table {
+    width: 60%;
+    text-align: center;
+    margin: auto;
+}
+
+table, th, td {
+    border: 1px solid rgb(223, 208, 208);
+    border-collapse: collapse;
+}
+
+td {
+    height: 60px;
+    padding: 10px;
+}
+
+.vertical__align__top {
+    vertical-align: top;
+}
+
+.vertical__align__middle {
+    vertical-align: middle;
+}
+
+.vertical__align__bottom {
+    vertical-align: bottom;
+}
+
+ul {
+    list-style-type: disclosure-closed;
+}
