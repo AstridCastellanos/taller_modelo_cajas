@@ -1,0 +1,30 @@
+:root {
+    font-family: 'montserrat', sans-serif;
+    line-height: 1.8vh;
+}
+
+header {
+    text-align: center;
+    text-align-last: center;
+    line-height: 6.0vh;
+}
+
+h1 {
+    font-size: 40px;
+    word-spacing: 20%;
+}
+
+header > h2 {
+    font-size: medium;
+    font-style: italic;
+    font-weight: 400;
+    letter-spacing: normal;
+    line-height: normal;
+}
+
+p {
+    text-indent: 5%;
+    text-align: justify;
+    text-align-last: center;
+}
+
